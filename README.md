@@ -121,4 +121,7 @@ All endpoints require authentication via Bearer token.
 
 - Backend runs on port 5000
 - Frontend runs on port 3000
+
 - All API requests from
+
+- Deployement link - https://projex-plum.vercel.app/
